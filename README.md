@@ -34,4 +34,4 @@ The dataset is synthetically generated for learning and demonstration purposes.
 - PBIX file – Complete Power BI dashboard.
 - Excel file – Source dataset.
 - Screenshots – Dashboard page previews.
-- PDF – Project documentation.
+
